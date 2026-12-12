@@ -7,6 +7,7 @@ on:
 env: 
   MONGODB_DB_NAME: gha-demo
 jobs:
+  environment: Testing
   test:
     env: 
       MONGODB_CLUSTER_ADDRESS: cluster0.y4bviau.mongodb.net
